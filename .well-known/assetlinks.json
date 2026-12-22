@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "live.fylo.apecraft.twa",
+        "sha256_cert_fingerprints": ["6C:6B:1A:50:16:AF:CD:D2:E2:CE:EC:94:4A:A7:2A:49:4C:DC:D9:52:2A:D7:CC:9F:2B:A0:27:68:93:00:93:AE"]
+      }
+    }]
